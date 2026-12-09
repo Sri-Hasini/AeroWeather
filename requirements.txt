@@ -1,0 +1,7 @@
+streamlit>=1.40,<2
+requests>=2.32,<3
+python-dotenv>=1.0,<2
+openai-agents>=0.2,<2
+pycountry>=24.6
+folium>=0.17,<1
+tzdata>=2024.1
